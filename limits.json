@@ -1,0 +1,242 @@
+{
+  "checked": "2026-12-30",
+  "limits": [
+    {
+      "id": "post.characters",
+      "group": "Posts",
+      "name": "Post length",
+      "value": 280,
+      "unit": "weighted characters",
+      "source": "https://docs.x.com/fundamentals/counting-characters"
+    },
+    {
+      "id": "post.characters.premium",
+      "group": "Posts",
+      "name": "Post length, Premium tiers",
+      "value": 25000,
+      "unit": "characters",
+      "source": "https://help.x.com/en/using-x/x-premium"
+    },
+    {
+      "id": "post.url_length",
+      "group": "Posts",
+      "name": "Characters used by any link",
+      "value": 23,
+      "unit": "characters",
+      "source": "https://docs.x.com/fundamentals/counting-characters"
+    },
+    {
+      "id": "post.emoji_weight",
+      "group": "Posts",
+      "name": "Characters used by one emoji or CJK character",
+      "value": 2,
+      "unit": "characters",
+      "source": "https://docs.x.com/fundamentals/counting-characters"
+    },
+    {
+      "id": "post.edit_window.premium",
+      "group": "Posts",
+      "name": "Time to edit a post, Premium tiers",
+      "value": 1,
+      "unit": "hours",
+      "note": "X says the number of edits is limited but gives no figure.",
+      "source": "https://help.x.com/en/using-x/x-premium"
+    },
+    {
+      "id": "daily.posts.unverified",
+      "group": "Daily activity",
+      "name": "Original posts per day, unverified accounts",
+      "value": 50,
+      "unit": "posts",
+      "note": "Split into smaller semi-hourly windows. The same page also mentions 2,400 updates per day in its troubleshooting section.",
+      "source": "https://help.x.com/en/rules-and-policies/x-limits"
+    },
+    {
+      "id": "daily.replies.unverified",
+      "group": "Daily activity",
+      "name": "Replies per day, unverified accounts",
+      "value": 200,
+      "unit": "replies",
+      "note": "Split into smaller semi-hourly windows.",
+      "source": "https://help.x.com/en/rules-and-policies/x-limits"
+    },
+    {
+      "id": "daily.direct_messages",
+      "group": "Daily activity",
+      "name": "Direct messages sent per day",
+      "value": 500,
+      "unit": "messages",
+      "source": "https://help.x.com/en/rules-and-policies/x-limits"
+    },
+    {
+      "id": "daily.follows",
+      "group": "Daily activity",
+      "name": "Follows per day",
+      "value": 400,
+      "unit": "follows",
+      "note": "Technical limit. X has separate rules against aggressive following.",
+      "source": "https://help.x.com/en/rules-and-policies/x-limits"
+    },
+    {
+      "id": "account.follow_ratio_threshold",
+      "group": "Account",
+      "name": "Accounts you can follow before a follower ratio applies",
+      "value": 5000,
+      "unit": "accounts",
+      "note": "The ratio differs per account and X does not publish it.",
+      "source": "https://help.x.com/en/rules-and-policies/x-limits"
+    },
+    {
+      "id": "account.email_changes",
+      "group": "Account",
+      "name": "Email address changes per hour",
+      "value": 4,
+      "unit": "changes",
+      "source": "https://help.x.com/en/rules-and-policies/x-limits"
+    },
+    {
+      "id": "profile.username",
+      "group": "Profile",
+      "name": "Username length",
+      "value": 15,
+      "unit": "characters",
+      "note": "Must be more than 4 characters. Letters, numbers and underscores only.",
+      "source": "https://help.x.com/en/managing-your-account/change-x-handle"
+    },
+    {
+      "id": "profile.bio",
+      "group": "Profile",
+      "name": "Bio length",
+      "value": 160,
+      "unit": "characters",
+      "source": "https://help.x.com/en/managing-your-account/how-to-customize-your-profile"
+    },
+    {
+      "id": "profile.photo",
+      "group": "Profile",
+      "name": "Recommended profile photo",
+      "value": "400x400",
+      "unit": "pixels",
+      "source": "https://help.x.com/en/managing-your-account/how-to-customize-your-profile"
+    },
+    {
+      "id": "profile.header",
+      "group": "Profile",
+      "name": "Recommended header image",
+      "value": "1500x500",
+      "unit": "pixels",
+      "source": "https://help.x.com/en/managing-your-account/how-to-customize-your-profile"
+    },
+    {
+      "id": "media.photos_per_post",
+      "group": "Media",
+      "name": "Photos per post",
+      "value": 4,
+      "unit": "photos",
+      "note": "The API media guide (docs.x.com/x-api/media/quickstart/best-practices) says 20, while the help center and the API post guide say 4.",
+      "source": "https://help.x.com/en/using-x/how-to-post"
+    },
+    {
+      "id": "media.photo_size",
+      "group": "Media",
+      "name": "Photo file size",
+      "value": 5,
+      "unit": "MB",
+      "note": "GIF, JPEG and PNG.",
+      "source": "https://help.x.com/en/using-x/posting-gifs-and-pictures"
+    },
+    {
+      "id": "media.gif_size.web",
+      "group": "Media",
+      "name": "Animated GIF file size on the web",
+      "value": 15,
+      "unit": "MB",
+      "note": "5 MB on mobile.",
+      "source": "https://help.x.com/en/using-x/posting-gifs-and-pictures"
+    },
+    {
+      "id": "media.alt_text",
+      "group": "Media",
+      "name": "Image description (alt text)",
+      "value": 1000,
+      "unit": "characters",
+      "source": "https://help.x.com/en/using-x/picture-descriptions"
+    },
+    {
+      "id": "media.video_length",
+      "group": "Media",
+      "name": "Video length, no subscription",
+      "value": 140,
+      "unit": "seconds",
+      "note": "Limits for posting through the API are different.",
+      "source": "https://help.x.com/en/using-x/x-videos"
+    },
+    {
+      "id": "media.video_size",
+      "group": "Media",
+      "name": "Video file size, no subscription",
+      "value": 512,
+      "unit": "MB",
+      "source": "https://help.x.com/en/using-x/x-videos"
+    },
+    {
+      "id": "media.video_length.premium",
+      "group": "Media",
+      "name": "Video length, Premium tiers",
+      "value": 3,
+      "unit": "hours",
+      "note": "Approximate. On x.com and X for iOS only.",
+      "source": "https://help.x.com/en/using-x/x-premium"
+    },
+    {
+      "id": "media.video_size.premium",
+      "group": "Media",
+      "name": "Video file size, Premium tiers",
+      "value": 8,
+      "unit": "GB",
+      "source": "https://help.x.com/en/using-x/x-premium"
+    },
+    {
+      "id": "poll.options",
+      "group": "Polls and lists",
+      "name": "Poll choices",
+      "value": 4,
+      "unit": "choices",
+      "note": "Minimum 2.",
+      "source": "https://help.x.com/en/using-x/x-polls"
+    },
+    {
+      "id": "poll.option_characters",
+      "group": "Polls and lists",
+      "name": "Characters per poll choice",
+      "value": 25,
+      "unit": "characters",
+      "source": "https://help.x.com/en/using-x/x-polls"
+    },
+    {
+      "id": "poll.duration_min",
+      "group": "Polls and lists",
+      "name": "Shortest poll",
+      "value": 5,
+      "unit": "minutes",
+      "source": "https://help.x.com/en/using-x/x-polls"
+    },
+    {
+      "id": "poll.duration_max",
+      "group": "Polls and lists",
+      "name": "Longest poll",
+      "value": 7,
+      "unit": "days",
+      "source": "https://help.x.com/en/using-x/x-polls"
+    },
+    {
+      "id": "list.name",
+      "group": "Polls and lists",
+      "name": "List name length",
+      "value": 25,
+      "unit": "characters",
+      "note": "Cannot begin with a number.",
+      "source": "https://help.x.com/en/using-x/x-lists"
+    }
+  ]
+}
